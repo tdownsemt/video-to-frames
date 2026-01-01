@@ -1,0 +1,10 @@
+# generated output
+output/
+config.json
+
+# python
+__pycache__/
+*.pyc
+
+# system
+.DS_Store
